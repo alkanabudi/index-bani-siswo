@@ -486,7 +486,7 @@
     // KONFIGURASI UTAMA:
     // Ganti string di bawah dengan URL Web App Apps Script Anda (berakhiran /exec)
     // =========================================================================
-    const DEFAULT_API_URL = '';
+    const DEFAULT_API_URL = 'https://script.google.com/macros/s/AKfycbxo4aXY8F0JGe5ZdPjaXnHk0faF-MkmBxCfgFjQ9J_uhgvhNwmhHy12xNBSpepf80AYEw/exec';
     const STORAGE_KEY = 'bani_siswo_portal_cache_v1';
     const API_OVERRIDE_KEY = 'bani_siswo_api_url_override';
 
